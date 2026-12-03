@@ -1,6 +1,6 @@
 # Summary
 
-Turkish version of the Penn Treebank. It consists of a total of 9,560 manually annotated sentences and 87,367 tokens. (It only includes sentences up to 15 words long.)
+Turkish version of the Penn Treebank. It consists of a total of 16,395 manually annotated sentences and 183,612 tokens. (It only includes sentences up to 20 words long.)
 
 
 # Introduction
@@ -31,11 +31,11 @@ License: CC BY-SA 4.0
 Includes text: yes
 Parallel: no
 Genre: nonfiction news
-Lemmas: converted from manual
-UPOS: converted from manual
+Lemmas: manual native
+UPOS: manual native
 XPOS: converted from manual
-Features: converted from manual
-Relations: converted from manual
+Features: manual native
+Relations: manual native
 Contributors:  Cesur, Neslihan; Kuzgun, Aslı; Yıldız, Olcay Taner; Marşan, Büşra; Kara, Neslihan; Arıcan, Bilge Nas; Özçelik, Merve; Aslan, Deniz Baran
 Contributing: elsewhere
 Contact: neslihancesur16@gmail.com; olcay.yildiz@ozyegin.edu.tr
